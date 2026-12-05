@@ -1,0 +1,14 @@
+# Temporary report build workspace
+/Experimental_Report/
+/report-cache/
+/gh-cli.zip
+/$null
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
